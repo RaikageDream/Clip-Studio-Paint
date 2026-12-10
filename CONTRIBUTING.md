@@ -1,7 +1,7 @@
 # Clip Studio Paint CRACK
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/Clip-Studio-Paint)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/Clip-Studio-Paint)
+> #### Archive Раsswоrd: `2026`
 
 
 Clip Studio Paint is a digital art application for drawing, painting, creating comics, and producing 2D animation.
